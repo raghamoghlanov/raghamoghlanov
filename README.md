@@ -74,12 +74,14 @@
 
 <div align="center">
 
-<a href="https://github.com/raghamoghlanov/batonix">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=raghamoghlanov&repo=batonix&theme=tokyonight&hide_border=true" />
-</a>
-<a href="https://github.com/raghamoghlanov/foundry">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=raghamoghlanov&repo=foundry&theme=tokyonight&hide_border=true" />
-</a>
+<a href="https://github.com/raghamoghlanov/batonix"><img src="https://img.shields.io/badge/Batonix-AI_software_factory-7C3AED?style=for-the-badge&logo=github" /></a>
+<a href="https://github.com/raghamoghlanov/foundry"><img src="https://img.shields.io/badge/Foundry-agent_build_pipeline-1F6FEB?style=for-the-badge&logo=github" /></a>
+<br/>
+<img src="https://img.shields.io/github/stars/raghamoghlanov/batonix?style=flat-square&label=Batonix%20stars" />
+<img src="https://img.shields.io/github/languages/top/raghamoghlanov/batonix?style=flat-square" />
+&nbsp;&nbsp;
+<img src="https://img.shields.io/github/stars/raghamoghlanov/foundry?style=flat-square&label=Foundry%20stars" />
+<img src="https://img.shields.io/github/languages/top/raghamoghlanov/foundry?style=flat-square" />
 
 </div>
 
@@ -135,8 +137,10 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=raghamoghlanov&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raghamoghlanov&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
+
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="170" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" height="170" />
 
 <img src="https://streak-stats.demolab.com?user=raghamoghlanov&theme=tokyonight&hide_border=true" />
 
