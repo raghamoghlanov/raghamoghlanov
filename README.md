@@ -15,6 +15,7 @@
 
 ## 🧑‍💻 About me
 
+- 🏥 **7 years** in software engineering, nearly **4 of them in health tech**, shipping in HIPAA and SOC 2 environments.
 - 🤖 I build **AI products**: RAG systems, LLM-powered assistants and multi-agent pipelines.
 - ⚙️ I design **backend systems** that are reliable at scale: APIs, payments, queues and event-driven services.
 - ☁️ I care about clean architecture, testing and observability.
